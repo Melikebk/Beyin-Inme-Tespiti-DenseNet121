@@ -1,0 +1,28 @@
+# Veri seti (hasta görüntüleri paylaşılmamalı)
+data/
+DATA/
+Binary_Stroke_DATA/
+*.dcm
+*.nii
+*.nii.gz
+*.zip
+*.rar
+
+# Model ağırlıkları
+*.pth
+*.pt
+*.ckpt
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# İşletim sistemi / editör
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
